@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import "../src/theme.css";
+
+@source "../src/**/*.{ts,tsx}";
+@source "../stories/**/*.{ts,tsx,mdx}";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    border-color: var(--border);
+  }
+
+  html,
+  body,
+  #storybook-root {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--ant-font-family);
+    font-size: var(--ant-font-size);
+    line-height: var(--ant-line-height);
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+}
+
+.sb-show-main.sb-main-centered #storybook-root {
+  width: min(100%, 1200px);
+  padding: 40px;
+}
+
+.docs-story,
+.sbdocs-wrapper,
+.sbdocs-preview {
+  background: var(--background) !important;
+  color: var(--foreground) !important;
+}

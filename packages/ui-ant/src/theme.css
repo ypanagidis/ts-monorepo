@@ -1,0 +1,181 @@
+/*
+ * Ant Design 6.5.2 default design tokens.
+ *
+ * This file intentionally uses the shadcn semantic token names consumed by the
+ * components while preserving Ant's seed, map, and alias token values.
+ */
+:root {
+  color-scheme: light;
+
+  --ant-blue-1: #e6f4ff;
+  --ant-blue-2: #bae0ff;
+  --ant-blue-3: #91caff;
+  --ant-blue-4: #69b1ff;
+  --ant-blue-5: #4096ff;
+  --ant-blue-6: #1677ff;
+  --ant-blue-7: #0958d9;
+  --ant-blue-8: #003eb3;
+  --ant-blue-9: #002c8c;
+  --ant-blue-10: #001d66;
+
+  --ant-color-success: #52c41a;
+  --ant-color-warning: #faad14;
+  --ant-color-error: #ff4d4f;
+  --ant-color-info: #1677ff;
+
+  --background: #ffffff;
+  --foreground: rgb(0 0 0 / 88%);
+  --card: #ffffff;
+  --card-foreground: rgb(0 0 0 / 88%);
+  --popover: #ffffff;
+  --popover-foreground: rgb(0 0 0 / 88%);
+  --primary: #1677ff;
+  --primary-foreground: #ffffff;
+  --secondary: rgb(0 0 0 / 4%);
+  --secondary-foreground: rgb(0 0 0 / 88%);
+  --muted: rgb(0 0 0 / 4%);
+  --muted-foreground: rgb(0 0 0 / 45%);
+  --accent: rgb(0 0 0 / 6%);
+  --accent-foreground: rgb(0 0 0 / 88%);
+  --destructive: #ff4d4f;
+  --destructive-foreground: #ffffff;
+  --border: #d9d9d9;
+  --input: #d9d9d9;
+  --ring: #91caff;
+
+  --chart-1: #1677ff;
+  --chart-2: #52c41a;
+  --chart-3: #faad14;
+  --chart-4: #722ed1;
+  --chart-5: #13c2c2;
+
+  --sidebar: #ffffff;
+  --sidebar-foreground: rgb(0 0 0 / 88%);
+  --sidebar-primary: #1677ff;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgb(0 0 0 / 6%);
+  --sidebar-accent-foreground: rgb(0 0 0 / 88%);
+  --sidebar-border: #f0f0f0;
+  --sidebar-ring: #91caff;
+
+  --radius: 6px;
+  --shadow-2xs: 0 1px 2px 0 rgb(0 0 0 / 3%);
+  --shadow-xs:
+    0 1px 2px 0 rgb(0 0 0 / 5%), 0 1px 6px -1px rgb(0 0 0 / 3%),
+    0 2px 4px 0 rgb(0 0 0 / 3%);
+  --shadow-sm:
+    0 1px 2px 0 rgb(0 0 0 / 5%), 0 1px 6px -1px rgb(0 0 0 / 3%),
+    0 2px 4px 0 rgb(0 0 0 / 3%);
+  --shadow:
+    0 6px 16px 0 rgb(0 0 0 / 8%), 0 3px 6px -4px rgb(0 0 0 / 12%),
+    0 9px 28px 8px rgb(0 0 0 / 5%);
+  --shadow-md: var(--shadow);
+  --shadow-lg: var(--shadow);
+  --shadow-xl: var(--shadow);
+  --shadow-2xl: var(--shadow);
+
+  --ant-font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  --ant-font-family-code:
+    "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+  --ant-font-size: 14px;
+  --ant-line-height: 1.5714285714;
+  --ant-control-height: 32px;
+  --ant-control-height-sm: 24px;
+  --ant-control-height-lg: 40px;
+  --ant-border-radius-xs: 2px;
+  --ant-border-radius-sm: 4px;
+  --ant-border-radius: 6px;
+  --ant-border-radius-lg: 8px;
+  --ant-motion-duration-fast: 0.1s;
+  --ant-motion-duration-mid: 0.2s;
+  --ant-motion-duration-slow: 0.3s;
+  --ant-motion-ease-out: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --ant-motion-ease-in-out: cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --background: #141414;
+  --foreground: rgb(255 255 255 / 85%);
+  --card: #141414;
+  --card-foreground: rgb(255 255 255 / 85%);
+  --popover: #1f1f1f;
+  --popover-foreground: rgb(255 255 255 / 85%);
+  --primary: #1668dc;
+  --primary-foreground: #ffffff;
+  --secondary: rgb(255 255 255 / 8%);
+  --secondary-foreground: rgb(255 255 255 / 85%);
+  --muted: rgb(255 255 255 / 8%);
+  --muted-foreground: rgb(255 255 255 / 45%);
+  --accent: rgb(255 255 255 / 12%);
+  --accent-foreground: rgb(255 255 255 / 85%);
+  --destructive: #dc4446;
+  --destructive-foreground: #ffffff;
+  --border: #424242;
+  --input: #424242;
+  --ring: #15325b;
+  --sidebar: #141414;
+  --sidebar-foreground: rgb(255 255 255 / 85%);
+  --sidebar-primary: #1668dc;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgb(255 255 255 / 12%);
+  --sidebar-accent-foreground: rgb(255 255 255 / 85%);
+  --sidebar-border: #303030;
+  --sidebar-ring: #15325b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --font-sans: var(--ant-font-family);
+  --font-mono: var(--ant-font-family-code);
+
+  --radius-sm: var(--ant-border-radius-xs);
+  --radius-md: var(--ant-border-radius-sm);
+  --radius-lg: var(--ant-border-radius);
+  --radius-xl: var(--ant-border-radius-lg);
+
+  --shadow-2xs: var(--shadow-2xs);
+  --shadow-xs: var(--shadow-xs);
+  --shadow-sm: var(--shadow-sm);
+  --shadow: var(--shadow);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+  --shadow-xl: var(--shadow-xl);
+  --shadow-2xl: var(--shadow-2xl);
+}

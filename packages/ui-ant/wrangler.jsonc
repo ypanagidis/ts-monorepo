@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "acme-ui-ant-storybook",
+  "compatibility_date": "2026-07-24",
+  "routes": [
+    {
+      "pattern": "ant-shadcn.yiannisp.com",
+      "custom_domain": true,
+    },
+  ],
+  "assets": {
+    "directory": "./storybook-static",
+  },
+}
